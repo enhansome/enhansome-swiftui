@@ -784,7 +784,7 @@
                 "open_issues": 95,
                 "owner": "AppPear",
                 "repo": "ChartView",
-                "stars": 5648,
+                "stars": 5649,
                 "topics": [
                   "chart",
                   "charts",
@@ -811,7 +811,7 @@
                 "open_issues": 8,
                 "owner": "ivanvorobei",
                 "repo": "SwiftUI",
-                "stars": 5625,
+                "stars": 5624,
                 "topics": [
                   "animate",
                   "composing-complex-interfaces",
@@ -896,7 +896,7 @@
                 "open_issues": 1,
                 "owner": "kitasuke",
                 "repo": "SwiftUI-MVVM",
-                "stars": 808,
+                "stars": 809,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:30:21.476Z"
@@ -917,7 +917,7 @@
                 "open_issues": 3,
                 "owner": "unixzii",
                 "repo": "SwiftUI-2048",
-                "stars": 734,
+                "stars": 733,
                 "topics": [
                   "demo",
                   "ios",
@@ -1383,7 +1383,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:43:49.513Z",
+    "last_updated": "2026-12-03T00:52:20.426Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collaborative list of awesome articles, talks, books, videos and code examples about SwiftUI.",
